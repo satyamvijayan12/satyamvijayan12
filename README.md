@@ -46,11 +46,6 @@ Tech Used: Python, OpenCV, CNN
 
 Tech Used: Python, API Integration
 
-## 📊 GitHub Stats
-
-![Satyam's GitHub stats](https://github-readme-stats.vercel.app/api?username=satyamvijayan12&show_icons=true&theme=tokyonight)
-
-
 ## 📫 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/satyam-vijayan-a5a6681b3
