@@ -6,14 +6,18 @@
 
 ## 🚀 About Me
 
-I transitioned from Electrical Engineering into Software & AI development, 
-where I focus on building practical, real-world solutions.
+I transitioned from Electrical Engineering into Applied AI,
+where I design and build real-time intelligent systems
+integrating Computer Vision and Large Language Models.
+
+My focus is on practical AI architecture, modular Python systems,
+and scalable API-driven applications.
 
 Currently working on:
-- 🤖 Facial Expression Detection AI
-- 🔗 OpenAI API–based intelligent response systems
-- 📊 Automation & Productivity Tools
-- 🌐 Web and digital systems via Zenexis Studio
+- DORA_AI – Emotion-aware AI system (MediaPipe + OpenAI API)
+- Real-time facial expression inference pipeline
+- LLM-based response orchestration
+- Automation and applied AI tooling
 
 ## 🛠 Tech Stack
 
@@ -21,6 +25,12 @@ Currently working on:
 - Python
 - JavaScript
 - SQL
+
+### 📐 System Focus
+- Real-time processing systems
+- Emotion-aware AI architectures
+- API orchestration & modular Python design
+- Intelligent automation
 
 ### 🤖 AI & Tools
 - OpenCV
@@ -53,4 +63,4 @@ Tech Used: Python, API Integration
 
 ---
 
-⭐ Always building. Always learning.
+> ⭐ Engineering intelligent systems at the intersection of vision and language.
