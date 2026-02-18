@@ -1,16 +1,61 @@
-## Hi there 👋
+# Hi, I'm Satyam 👋  
 
-<!--
-**satyamvijayan12/satyamvijayan12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electrical Engineering Graduate (2024)  
+💻 Aspiring Software & AI Developer  
+⚡ Passionate about Automation, AI Systems & Scalable Tech  
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I transitioned from Electrical Engineering into Software & AI development, 
+where I focus on building practical, real-world solutions.
+
+Currently working on:
+- 🤖 Facial Expression Detection AI
+- 🔗 OpenAI API–based intelligent response systems
+- 📊 Automation & Productivity Tools
+- 🌐 Web and digital systems via Zenexis Studio
+
+## 🛠 Tech Stack
+
+### 👨‍💻 Programming
+- Python
+- JavaScript
+- SQL
+
+### 🤖 AI & Tools
+- OpenCV
+- TensorFlow / PyTorch (basic)
+- OpenAI API
+- Git & GitHub
+
+### 🌐 Web
+- HTML
+- CSS
+- Basic React
+- REST APIs
+
+## 📌 Featured Projects
+
+### 🔍 Facial Expression Detection AI
+> AI model that detects and classifies human facial emotions using computer vision.
+
+Tech Used: Python, OpenCV, CNN
+
+### 🤖 AI Response Engine
+> Intelligent response system using OpenAI API for dynamic conversational outputs.
+
+Tech Used: Python, API Integration
+
+## 📊 GitHub Stats
+
+![Satyam's GitHub stats](https://github-readme-stats.vercel.app/api?username=satyamvijayan12&show_icons=true&theme=tokyonight)
+
+
+## 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/satyam-vijayan-a5a6681b3
+- Email: genesislabsinc@gmail.com
+
+---
+
+⭐ Always building. Always learning.
