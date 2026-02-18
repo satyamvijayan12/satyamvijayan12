@@ -1,7 +1,7 @@
 # Hi, I'm Satyam 👋  
 
 🎓 Electrical Engineering Graduate (2024)  
-💻 Aspiring Software & AI Developer  
+💻 Applied Software & AI Developer  
 ⚡ Passionate about Automation, AI Systems & Scalable Tech  
 
 ## 🚀 About Me
